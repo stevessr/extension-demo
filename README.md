@@ -32,6 +32,17 @@ pnpm dev
 pnpm build
 ```
 
+### Build extension (produce distributable)
+
+This project is structured as a browser extension. The `pnpm build` command will:
+
+- run type checks
+- run the Vite build
+- assemble an extension-ready folder at `dist-extension/` (build output + files from `public/`)
+
+After building, load the extension in Chrome/Edge by opening `chrome://extensions`, enabling "Developer mode", and choosing "Load unpacked" then selecting the `dist-extension/` directory.
+
+
 ### Run Unit Tests with [Vitest](https://vitest.dev/)
 
 ```sh
